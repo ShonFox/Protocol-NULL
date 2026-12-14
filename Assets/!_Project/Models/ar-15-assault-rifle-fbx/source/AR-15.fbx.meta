@@ -1,0 +1,942 @@
+fileFormatVersion: 2
+guid: 9a01ca0eaa3ec9746ae23b9644b8c8b1
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: AR-15(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: AR-15.step
+      parentName: AR-15(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.022666758, y: -0.0336248, z: -0.44987193, w: 0.892172}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Upper.step
+      parentName: AR-15.step
+      position: {x: -0.5316794, y: 0.10197555, z: 0.01300482}
+      rotation: {x: 0.42323974, y: 0.9054192, z: -0.011924496, w: -0.030693512}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Upper Receiver Assembly.step
+      parentName: Upper.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrier Group.step
+      parentName: Upper Receiver Assembly.step
+      position: {x: -0.123582825, y: 0.082069404, z: -0.00008131883}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Assembly.step
+      parentName: Bolt Carrier Group.step
+      position: {x: -0.012655114, y: -2.7755576e-17, z: -8.673617e-18}
+      rotation: {x: 0.65452605, y: 0.26757365, z: -0.65452605, w: -0.26757365}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ejector.step
+      parentName: Bolt Assembly.step
+      position: {x: 9.992007e-16, y: 0.00434, z: -0.0031749893}
+      rotation: {x: -6.6915954e-17, y: -6.517978e-17, z: 1, w: 6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ejector Pin.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.004735, y: 0.0029279229, z: -0.009451711}
+      rotation: {x: -3.9252314e-17, y: -0.7071068, z: -3.9252314e-17, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Extractor.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.000044999997, y: -0.00349, z: -0.00027}
+      rotation: {x: -6.6915954e-17, y: -6.517978e-17, z: 1, w: 6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Extrtactor Pin.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.00563, y: -0.0026699998, z: -0.02006}
+      rotation: {x: -3.9252314e-17, y: -0.7071068, z: -3.9252314e-17, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Extractor Spring Retainer.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.000044999997, y: -0.00269, z: -0.02877}
+      rotation: {x: -0.5, y: -0.5, z: -0.5, w: 0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ring.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.0000068076647, y: 0.0000021291655, z: -0.0524892}
+      rotation: {x: 6.517978e-17, y: -6.6915954e-17, z: -5.551115e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ring.step 2
+      parentName: Bolt Assembly.step
+      position: {x: -0.0000068076647, y: 0.0000021291655, z: -0.0516764}
+      rotation: {x: 6.517978e-17, y: -6.6915954e-17, z: -5.551115e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ring.step 1
+      parentName: Bolt Assembly.step
+      position: {x: -0.0000068076647, y: 0.0000021291655, z: -0.0520828}
+      rotation: {x: 6.517978e-17, y: -6.6915954e-17, z: -5.551115e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Body.step
+      parentName: Bolt Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 6.933085e-15, y: -6.5651787e-15, z: 1, w: 0.00000016967218}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Extractor Spring.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.110653296, y: 0.0044985125, z: 0.0964436}
+      rotation: {x: -0.49710312, y: 0.500988, z: 0.5028949, w: -0.49899524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Ejector Spring.step
+      parentName: Bolt Assembly.step
+      position: {x: -0.00055919, y: 0.005099544, z: -0.011736071}
+      rotation: {x: 0.27313873, y: 0.6522233, z: 0.6522233, w: 0.27313873}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrrier Assembly.step
+      parentName: Bolt Carrier Group.step
+      position: {x: -0.000016, y: -2.7755576e-17, z: -8.673617e-18}
+      rotation: {x: 0.003892244, y: 6.9534536e-15, z: -2.760847e-17, w: 0.99999243}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrier Gas Key.step
+      parentName: Bolt Carrrier Assembly.step
+      position: {x: 0.069920994, y: 0.010617001, z: -0.000044080647}
+      rotation: {x: 6.1233554e-17, y: 1, z: -0.00000016967218, w: 7.166659e-15}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrier.step
+      parentName: Bolt Carrrier Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrier Gas Key Screw 1.step
+      parentName: Bolt Carrrier Assembly.step
+      position: {x: 0.052140996, y: 0.0059230393, z: -0.000012943031}
+      rotation: {x: -5.2702072e-15, y: -0.7071068, z: 0.7071068, w: -5.98484e-15}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Carrier Gas Key Screw 2.step
+      parentName: Bolt Carrrier Assembly.step
+      position: {x: 0.064840995, y: 0.0059220633, z: -0.000047544818}
+      rotation: {x: -4.8523375e-15, y: -0.7071068, z: 0.7071068, w: -4.938933e-15}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Firing Pin.step
+      parentName: Bolt Carrier Group.step
+      position: {x: 0.07290408, y: -2.7755576e-17, z: -1.5612511e-17}
+      rotation: {x: 1.2854833e-19, y: -0.7071068, z: 1.2854833e-19, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Retaining Pin.step
+      parentName: Bolt Carrier Group.step
+      position: {x: 0.0642747, y: 0.00396924, z: 0.01}
+      rotation: {x: 3.302654e-17, y: -3.302654e-17, z: -0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Cam Pin.step
+      parentName: Bolt Carrier Group.step
+      position: {x: 0.023234997, y: -0.0048887613, z: 0.001879972}
+      rotation: {x: -5.3322754e-14, y: -0.56169313, z: 0.82734567, w: -2.995455e-14}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Charging Handle Assembly.step
+      parentName: Upper Receiver Assembly.step
+      position: {x: -0.00026714298, y: 0, z: 0}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Charging Handle Spring.step
+      parentName: Charging Handle Assembly.step
+      position: {x: 0.041295584, y: 0.10429731, z: -0.008267883}
+      rotation: {x: 3.9981812e-18, y: 0.7043492, z: 0.70985365, w: -9.022769e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Charging Handle Roll Pin.step
+      parentName: Charging Handle Assembly.step
+      position: {x: 0.034328762, y: 0.10377501, z: -0.0059717214}
+      rotation: {x: 3.9981812e-18, y: 0.7043492, z: 0.70985365, w: -9.022769e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Charging Handle Latch.step
+      parentName: Charging Handle Assembly.step
+      position: {x: 0.07948787, y: 0.10508612, z: 0.078965925}
+      rotation: {x: -0.31128514, y: 0.6379606, z: -0.63301367, w: -0.30887133}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Charging Handle.step
+      parentName: Charging Handle Assembly.step
+      position: {x: 0.03136178, y: 0.100535125, z: 0.0000007994186}
+      rotation: {x: 0.0027522324, y: -0.70710146, z: -0.0027522324, w: 0.70710146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Assembly.step
+      parentName: Upper Receiver Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Pin.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.13832322, y: 0.07587804, z: 0.01736598}
+      rotation: {x: 0.0027522324, y: 0.70710146, z: 0.0027522324, w: 0.70710146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.08464823, y: 0.07587804, z: 0.01736598}
+      rotation: {x: 0.9946182, y: 2.5501399e-15, z: -2.1973185e-16, w: 0.103608295}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Latch Backstop.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.08464823, y: 0.07150593, z: 0.022323515}
+      rotation: {x: 1.2999788e-15, y: -0.63003916, z: 0.7765634, w: -1.5975466e-15}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Latch Detent.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.08464823, y: 0.056592114, z: 0.022960957}
+      rotation: {x: -0.17612183, y: 0.7563278, z: 0.6136217, w: 0.14289065}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Latch Roll Pin.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.08604074, y: 0.061760854, z: 0.020693943}
+      rotation: {x: 0.9189074, y: 0.039649177, z: 0.3806239, w: 0.09572158}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Latch Spring.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.086073786, y: 0.06401718, z: 0.02131975}
+      rotation: {x: -5.57957e-17, y: 0.9962221, z: -0.08684261, w: 6.503078e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ' '
+      parentName: Dust Cover Latch Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  1'
+      parentName: Dust Cover Latch Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Spring.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.0756721, y: 0.07569622, z: 0.015692068}
+      rotation: {x: -0.51728815, y: 0.51728815, z: 0.4820923, w: 0.4820923}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover Latch Flat Spring.step
+      parentName: Dust Cover Assembly.step
+      position: {x: 0.059382398, y: 0.06618285, z: -0.011711539}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250886e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dust Cover C-Clip.step
+      parentName: Dust Cover Assembly.step
+      position: {x: -0.12877828, y: 0.075992376, z: 0.01764116}
+      rotation: {x: 1.2402099e-18, y: -0.56724036, z: 0.8235523, w: 7.520571e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Assembly.step
+      parentName: Upper Receiver Assembly.step
+      position: {x: 0.058432415, y: 0.06618285, z: -0.011711539}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250957e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Button.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.024197929, y: 0.016072452, z: -0.03687988}
+      rotation: {x: 0.5879366, y: 0.587939, z: -0.39284888, w: -0.39284617}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Pawl.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.028128803, y: 0.016144782, z: -0.03455254}
+      rotation: {x: -0.57717097, y: 0.5937163, z: 0.38895923, w: -0.40383825}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Pawl Roll Pin.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.033756763, y: 0.012667674, z: -0.03402503}
+      rotation: {x: -0.70630336, y: 0.00020268072, z: 0.0009958964, w: 0.70790863}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Pawl Plunger.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.020616531, y: 0.015783545, z: -0.038694963}
+      rotation: {x: -0.42834046, y: 0.4229011, z: -0.56216735, w: 0.5671393}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Pawl Spring.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.017403077, y: 0.014842627, z: -0.039647523}
+      rotation: {x: 0.0976158, y: -0.0976158, z: -0.70033646, w: 0.70033646}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Spring.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.01082584, y: 0.015724998, z: -0.03751902}
+      rotation: {x: 0.3890426, y: 0.59046245, z: 0.59046245, w: -0.3890426}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Forward Assist Pin.step
+      parentName: Forward Assist Assembly.step
+      position: {x: 0.032803632, y: 0.01659827, z: -0.028964238}
+      rotation: {x: -0.710808, y: -0.0034709165, z: 0.0018839594, w: 0.70337504}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Upper Receiver Body.step
+      parentName: Upper Receiver Assembly.step
+      position: {x: -0.35169777, y: 0.21989934, z: -0.01965477}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250957e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Assembly.step
+      parentName: Upper.step
+      position: {x: -0.15207644, y: 0.082069404, z: -0.00008131883}
+      rotation: {x: -5.306882e-37, y: -1.1676644e-17, z: 4.5448692e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Front Sight Assembly.step
+      parentName: Barrel Assembly.step
+      position: {x: -0.2183386, y: -2.7755576e-17, z: 8.673617e-18}
+      rotation: {x: 0.62135786, y: 0.1060389, z: -0.3524996, w: 0.691675}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Detent.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.0038354164, y: 0.057909276, z: 0.00041433418}
+      rotation: {x: -8.491011e-36, y: -4.6706575e-17, z: 1.8179477e-19, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Spring.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.0038354164, y: 0.041040048, z: 0.00028832175}
+      rotation: {x: 4.0903208e-16, y: 0.7071068, z: 0.7071068, w: 3.0560057e-16}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Post.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.008991868, y: 0.056309078, z: 0.0003887612}
+      rotation: {x: 1.8136528e-19, y: 0.7085862, z: 1.8136528e-19, w: 0.7056243}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Sling Swivel.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.040360596, y: -0.04257548, z: -0.00016499999}
+      rotation: {x: -0.5, y: -0.5, z: 0.5, w: 0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.00000001640625, y: -0.0000049413297, z: -0.00003115159}
+      rotation: {x: 0.0027522324, y: -0.70710146, z: -0.0027522324, w: 0.70710146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Pin 2.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.004860188, y: -0.008825238, z: -0.00044400504}
+      rotation: {x: 0.0027522324, y: 0.70710146, z: 0.0027522324, w: 0.70710146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Pin 1.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.04057689, y: -0.0088269245, z: -0.00022733162}
+      rotation: {x: 0.0027522324, y: 0.70710146, z: 0.0027522324, w: 0.70710146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Gas Block Roll Pin.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.028317414, y: 0.015851773, z: 0.00009228773}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250886e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Front Sight Sling Swivel Rivet.step
+      parentName: Barrel Front Sight Assembly.step
+      position: {x: 0.42884746, y: -0.015886554, z: -0.01163022}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250886e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Extension.step
+      parentName: Barrel Assembly.step
+      position: {x: -0, y: -2.7755576e-17, z: -1.7347235e-18}
+      rotation: {x: -6.427416e-20, y: 0.7071068, z: 6.427416e-20, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Indexing Pin.step
+      parentName: Barrel Assembly.step
+      position: {x: 0.21050884, y: -0.04621973, z: -0.011866353}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250957e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Nut.step
+      parentName: Barrel Assembly.step
+      position: {x: 0.013335, y: -2.7755576e-17, z: -1.7347235e-18}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel.step
+      parentName: Barrel Assembly.step
+      position: {x: -0, y: -2.7755576e-17, z: -1.7347235e-18}
+      rotation: {x: 0.003892244, y: 1.1971082e-14, z: 1.4530559e-15, w: 0.99999243}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Gas Tube.step
+      parentName: Barrel Assembly.step
+      position: {x: -0.19451697, y: 0.015869578, z: 0.00009242622}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Gas Plug.step
+      parentName: Barrel Assembly.step
+      position: {x: -0.194771, y: 0.015874999, z: 8.673617e-18}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Barrel Flash Hider.step
+      parentName: Barrel Assembly.step
+      position: {x: -0.335153, y: -2.7755576e-17, z: 1.3877788e-17}
+      rotation: {x: -2.1227527e-36, y: -2.3353287e-17, z: 9.0897385e-20, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Assembly.step
+      parentName: Upper.step
+      position: {x: 0.058432415, y: 0.06618285, z: -0.011711539}
+      rotation: {x: -1.1717076e-15, y: 0.99999243, z: 0.003892244, w: 6.250992e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Half.step
+      parentName: Handguard Assembly.step
+      position: {x: 0.2121132, y: 0.015976608, z: -0.0115062}
+      rotation: {x: 0.70985365, y: 8.32072e-18, z: -8.192173e-18, w: 0.7043492}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Half.step 1
+      parentName: Handguard Assembly.step
+      position: {x: 0.2121132, y: 0.015976608, z: -0.0115062}
+      rotation: {x: -0.7043492, y: 8.192173e-18, z: 8.32072e-18, w: 0.70985365}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Delta Ring.step
+      parentName: Handguard Assembly.step
+      position: {x: 0.2000482, y: 0.015976608, z: -0.0115062}
+      rotation: {x: 0.50511056, y: 0.50511056, z: -0.4948367, w: 0.4948367}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Delta Ring Retainer.step
+      parentName: Handguard Assembly.step
+      position: {x: 0.20032385, y: 0.01644321, z: -0.011581463}
+      rotation: {x: 0.006602522, y: 0.006602522, z: -0.70707595, w: 0.70707595}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Endcap.step
+      parentName: Handguard Assembly.step
+      position: {x: 0.3760258, y: 0.016021749, z: -0.011506508}
+      rotation: {x: 0.50039256, y: -0.49960715, z: -0.50039256, w: 0.49960715}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Handguard Wave Spring.step
+      parentName: Handguard Assembly.step
+      position: {x: 0.21382686, y: 0.016038941, z: -0.011499999}
+      rotation: {x: -8.256635e-18, y: -8.256635e-18, z: 0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ' '
+      parentName: Handguard Wave Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  3'
+      parentName: Handguard Wave Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  2'
+      parentName: Handguard Wave Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  1'
+      parentName: Handguard Wave Spring.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: 5.56x45mm 55 grain FMJ Cartridge.step
+      parentName: Upper.step
+      position: {x: -0.23277174, y: 0.059697654, z: -0.00025547537}
+      rotation: {x: 0.003892244, y: 5.4845565e-15, z: 9.784645e-16, w: 0.99999243}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Primer .step
+      parentName: 5.56x45mm 55 grain FMJ Cartridge.step
+      position: {x: 0.09969199, y: 0.020156302, z: 0.000011196921}
+      rotation: {x: -0.0025262183, y: -3.1295578e-17, z: -4.269961e-17, w: 0.99999684}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ' '
+      parentName: Primer .step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  1'
+      parentName: Primer .step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Case.step
+      parentName: 5.56x45mm 55 grain FMJ Cartridge.step
+      position: {x: 0.099708796, y: 0.022372425, z: -1.0408341e-17}
+      rotation: {x: -5.485996e-30, y: -3.097107e-17, z: -4.2935557e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bullet.step
+      parentName: 5.56x45mm 55 grain FMJ Cartridge.step
+      position: {x: 0.06174016, y: 0.022372425, z: -8.673617e-18}
+      rotation: {x: -5.485996e-30, y: -3.097107e-17, z: -4.2935557e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Lower.step
+      parentName: AR-15.step
+      position: {x: -0.59011185, y: 0.16806524, z: 0.0250534}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Lower Receiver Assembly.step
+      parentName: Lower.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fire Control Group.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.069118306, y: -0.022199417, z: 0.58406174, w: 0.8084564}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hammer Assembly.step
+      parentName: Fire Control Group.step
+      position: {x: 0.09903459, y: -0.015874999, z: -0.0151003}
+      rotation: {x: -0.5244036, y: 0.47434258, z: -0.47434258, w: 0.5244036}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hammer.step
+      parentName: Hammer Assembly.step
+      position: {x: 0.000050697316, y: 0.00010160075, z: 0.000020432863}
+      rotation: {x: 0, y: 0.04806442, z: -0, w: 0.99884427}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ' '
+      parentName: Hammer.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  1'
+      parentName: Hammer.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hammer Pin Retaining Spring J-Pin.step
+      parentName: Hammer Assembly.step
+      position: {x: 0.0051042987, y: -0.0037670785, z: 0.0029969104}
+      rotation: {x: 0.035089687, y: 0.7062356, z: 0.7062356, w: -0.035089687}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hammer Spring.step
+      parentName: Hammer Assembly.step
+      position: {x: 0.00502202, y: -0.011950243, z: -0.000363868}
+      rotation: {x: 0, y: 0.037480574, z: -0, w: 0.9992974}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hammer Pin.step
+      parentName: Hammer Assembly.step
+      position: {x: 0.000050697316, y: 0.0076591, z: 0.000020432863}
+      rotation: {x: 0.035398453, y: 0.035398453, z: 0.7062202, w: 0.7062202}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Assembly.step
+      parentName: Fire Control Group.step
+      position: {x: 0.0862688, y: -0.031379282, z: -0.0114017995}
+      rotation: {x: 0.9126959, y: 0.03182655, z: -0.3882153, w: -0.12354043}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger.step
+      parentName: Trigger Assembly.step
+      position: {x: 0.00007101142, y: 0.000032032756, z: -0.000073399424}
+      rotation: {x: -4.9999894e-16, y: -1.0253802e-18, z: -0.0020507604, w: 0.9999979}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ' '
+      parentName: Trigger.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: '  1'
+      parentName: Trigger.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Spring.step
+      parentName: Trigger Assembly.step
+      position: {x: -0.006393039, y: -0.011258513, z: 0.004433426}
+      rotation: {x: 0.6259089, y: -0.3289955, z: -0.3289955, w: 0.6259089}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Disconnector Spring.step
+      parentName: Trigger Assembly.step
+      position: {x: -0.026431689, y: -0.0069856946, z: 0.0002589895}
+      rotation: {x: 0.00955888, y: 0.99995434, z: -6.0644264e-17, w: -6.1812064e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Disconnector.step
+      parentName: Trigger Assembly.step
+      position: {x: -0.009144236, y: -0.0067885593, z: -0.0015733994}
+      rotation: {x: 1.0105333e-13, y: -7.295506e-15, z: 0.9999757, w: 0.0069732624}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Pin.step
+      parentName: Trigger Assembly.step
+      position: {x: -0.009144236, y: -0.0067885593, z: 0.011357599}
+      rotation: {x: 0.70660776, y: -0.026560854, z: 0.70660776, w: 0.026560854}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fire Selector Assembly.step
+      parentName: Fire Control Group.step
+      position: {x: 0.0490474, y: -0.0181356, z: -0.0232918}
+      rotation: {x: 0.5, y: -0.5, z: -0.5, w: 0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fire Selector Detent.step
+      parentName: Fire Selector Assembly.step
+      position: {x: 0.011730119, y: 0.0044675088, z: -0.0000126}
+      rotation: {x: -0.5, y: 0.5, z: 0.5, w: 0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fire Selector.step
+      parentName: Fire Selector Assembly.step
+      position: {x: 0.0000878, y: 0.00015380087, z: -0.0000126}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fire Selector Spring.step
+      parentName: Fire Selector Assembly.step
+      position: {x: -0.015654186, y: 0.0044353455, z: -0.000026947537}
+      rotation: {x: -0.62188107, y: 0.62188107, z: 0.33654714, w: 0.33654714}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Catch Assembly.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: 0.1103122, y: -0.0074422, z: -0.018643599}
+      rotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Catch Detent.step
+      parentName: Bolt Catch Assembly.step
+      position: {x: -0.008590275, y: -0.0038135406, z: 0.0020787986}
+      rotation: {x: -0.7052171, y: 0.7052171, z: -0.051660873, w: -0.051660873}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Catch Body.step
+      parentName: Bolt Catch Assembly.step
+      position: {x: 0.00015651411, y: 0.0025801728, z: 0.00018060001}
+      rotation: {x: 0, y: 0, z: 0.05660566, w: 0.99839664}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Catch Roll Pin.step
+      parentName: Bolt Catch Assembly.step
+      position: {x: -0.023006419, y: 0.0025687998, z: 0.0024607999}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bolt Catch Spring.step
+      parentName: Bolt Catch Assembly.step
+      position: {x: -0.012934802, y: -0.003854081, z: 0.00377634}
+      rotation: {x: 0.5, y: 0.5, z: 0.5, w: -0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Catch Assembly.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: 0.1122426, y: -0.020742929, z: -0.021767799}
+      rotation: {x: -6.123234e-17, y: 1, z: 6.123234e-17, w: -6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Catch Bar.step
+      parentName: Magazine Catch Assembly.step
+      position: {x: 0.0055694324, y: -0.0030060697, z: -0.024456378}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Catch Button.step
+      parentName: Magazine Catch Assembly.step
+      position: {x: 0.11204558, y: 0.02085153, z: -0.021687998}
+      rotation: {x: -6.123234e-17, y: 1, z: 6.123234e-17, w: -6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Catch Spring.step
+      parentName: Magazine Catch Assembly.step
+      position: {x: -0.0033932987, y: -0.00007209605, z: -0.018462444}
+      rotation: {x: -3.61713e-16, y: 0.7071068, z: 0.7071068, w: 2.7511739e-16}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard Assembly.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: 0.1167257, y: -0.06579714, z: -0.0166878}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard.step
+      parentName: Trigger Guard Assembly.step
+      position: {x: -0, y: 0.000900145, z: -0.00020320018}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard Detent.step
+      parentName: Trigger Guard Assembly.step
+      position: {x: -0.003175, y: 0.004075145, z: 0.0027051002}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard Roll Pin.step
+      parentName: Trigger Guard Assembly.step
+      position: {x: -0.050001323, y: 0.004085114, z: 0.0053765997}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard Spring.step
+      parentName: Trigger Guard Assembly.step
+      position: {x: -0.0014376055, y: 0.004125543, z: 0.008507377}
+      rotation: {x: -0.7071068, y: -7.071068e-16, z: -7.071068e-16, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Trigger Guard Spring Roll Pin.step
+      parentName: Trigger Guard Assembly.step
+      position: {x: -0.003164094, y: 0.004075143, z: 0.009230302}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Assembly.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Pin Back.step
+      parentName: Takedown Assembly.step
+      position: {x: 0.028651198, y: -0.00635, z: -0.0240612}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Pin Front.step
+      parentName: Takedown Assembly.step
+      position: {x: 0.19057618, y: -0.00635, z: -0.029340899}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Pin Detent.step
+      parentName: Takedown Assembly.step
+      position: {x: 0.027463013, y: -0.0063565252, z: -0.019919753}
+      rotation: {x: -0.039006043, y: 0.039006043, z: 0.70603013, w: 0.70603013}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Pin Detent.step 1
+      parentName: Takedown Assembly.step
+      position: {x: 0.1894225, y: -0.00635, z: -0.026034998}
+      rotation: {x: 0.04844432, y: -0.04844432, z: 0.7054454, w: 0.7054454}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Spring Back.step
+      parentName: Takedown Assembly.step
+      position: {x: 0.00023750965, y: -0.007206736, z: -0.019955123}
+      rotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Takedown Spring Front.step
+      parentName: Takedown Assembly.step
+      position: {x: 0.16173752, y: -0.0071989573, z: -0.026085611}
+      rotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Retainer Assembly.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Spring Retainer.step
+      parentName: Buffer Retainer Assembly.step
+      position: {x: 0.0131614, y: -0.011318283, z: -0.011226799}
+      rotation: {x: -0.020170284, y: -0.38487196, z: -0.04829298, w: 0.92148495}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Retainer Spring.step
+      parentName: Buffer Retainer Assembly.step
+      position: {x: 0.0147071155, y: -0.016592782, z: -0.011223814}
+      rotation: {x: 0, y: 0, z: -0.0478038, w: 0.9988568}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Lower Receiver Body.step
+      parentName: Lower Receiver Assembly.step
+      position: {x: 0.1906, y: -0.0063734, z: -0.0113284}
+      rotation: {x: -6.123234e-17, y: 1, z: 6.123234e-17, w: -1.7602756e-14}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Assembly.step
+      parentName: Lower.step
+      position: {x: -0.0007, y: 0.0002, z: 0}
+      rotation: {x: 0.19040279, y: 0.19642727, z: 0.50684476, w: 0.8174788}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Assembly.step
+      parentName: Buffer Tube Assembly.step
+      position: {x: 0.0135865705, y: 0.0157988, z: -0.011226799}
+      rotation: {x: -0.18063729, y: 0.18063729, z: 0.6836448, w: 0.6836448}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Body.step
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0, y: 0.000019321313, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Bumper.step
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0, y: 0.060191922, z: 9.992007e-16}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Disc.step
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: 9.714451e-16, y: 0.008375898, z: 9.992007e-16}
+      rotation: {x: -0.70450115, y: 0.060647745, z: 0.060647745, w: 0.70450115}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Disc.step 2
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0, y: 0.025749516, z: 0}
+      rotation: {x: -0.6972558, y: 0.117619716, z: 0.117619716, w: 0.6972558}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight Disc.step 1
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0, y: 0.0431231, z: 0}
+      rotation: {x: 0.2367736, y: 0.66628695, z: 0.66628695, w: -0.2367736}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Weight Roll Pin.step
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: 0.0000022331872, y: 0.066517554, z: 0.00009850464}
+      rotation: {x: -0.0003600417, y: 0.0003600417, z: -0.7071067, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight 1.step
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0.15321024, y: -0.5589322, z: -0.10294351}
+      rotation: {x: 0.18063729, y: -0.18063729, z: -0.6836448, w: 0.6836448}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight 1.step 2
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0.15321024, y: -0.54155856, z: -0.10294351}
+      rotation: {x: 0.18063729, y: -0.18063729, z: -0.6836448, w: 0.6836448}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Weight 1.step 1
+      parentName: Buffer Tube Weight Assembly.step
+      position: {x: -0.15321024, y: -0.524185, z: -0.10294351}
+      rotation: {x: 0.18063729, y: -0.18063729, z: -0.6836448, w: 0.6836448}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Rotation Lock.step
+      parentName: Buffer Tube Assembly.step
+      position: {x: -0.0024496051, y: 0.0157988, z: -0.011226799}
+      rotation: {x: 0.5, y: 0.5, z: -0.5, w: 0.5}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Nut.step
+      parentName: Buffer Tube Assembly.step
+      position: {x: -0.0024496054, y: 0.0157988, z: -0.011226799}
+      rotation: {x: 0.20176156, y: -0.20176156, z: 0.67771107, w: 0.67771107}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Tube Body.step
+      parentName: Buffer Tube Assembly.step
+      position: {x: -0.17075597, y: 0.0157988, z: -0.011226799}
+      rotation: {x: -0.013296919, y: 0.7069818, z: -0.013296919, w: 0.7069818}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Buffer Spring.step
+      parentName: Buffer Tube Assembly.step
+      position: {x: 0.0067023337, y: 0.026876701, z: -0.010566598}
+      rotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Assembly.step
+      parentName: Lower.step
+      position: {x: -0.0007, y: 0.0002, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Swivel.step
+      parentName: Stock Assembly.step
+      position: {x: -0.15527415, y: -0.08791831, z: -0.007323995}
+      rotation: {x: 0.37454036, y: 0.9270199, z: -0.017435398, w: 0.0070443577}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Latch.step
+      parentName: Stock Assembly.step
+      position: {x: -0.049851984, y: -0.034281436, z: 0.000075045886}
+      rotation: {x: 1.1881428e-17, y: -0.6936848, z: 0.7202787, w: -7.3569265e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Pin.step
+      parentName: Stock Assembly.step
+      position: {x: -0.06850828, y: -0.039546728, z: -0.009144185}
+      rotation: {x: 0.03700711, y: 0.7061377, z: 0.03700711, w: 0.7061377}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Swivel Screw.step
+      parentName: Stock Assembly.step
+      position: {x: -0.15865315, y: -0.06878709, z: -0.00804389}
+      rotation: {x: -0.00017029402, y: 0.7084951, z: 0.07354708, w: 0.7018729}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Bolt.step
+      parentName: Stock Assembly.step
+      position: {x: -0.07358828, y: -0.043861676, z: -0.008981816}
+      rotation: {x: 0.49050924, y: -0.49050924, z: 0.50931394, w: 0.50931394}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Bolt Nut.step
+      parentName: Stock Assembly.step
+      position: {x: -0.07358828, y: -0.042605266, z: -0.009029094}
+      rotation: {x: 0.6936848, y: 0, z: -0, w: 0.7202787}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Body.step
+      parentName: Stock Assembly.step
+      position: {x: -0.016184283, y: 0.0157988, z: -0.011226799}
+      rotation: {x: -0.013296919, y: 0.7069818, z: -0.013296919, w: 0.7069818}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Stock Spring.step
+      parentName: Stock Assembly.step
+      position: {x: -0.069910996, y: -0.0275, z: -0.010128489}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Pistol Grip Assembly.step
+      parentName: Lower.step
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Pistol Grip.step
+      parentName: Pistol Grip Assembly.step
+      position: {x: 0.040315356, y: -0.04963637, z: 0.000065399625}
+      rotation: {x: 7.7222744e-16, y: 0.7071068, z: -0.7071068, w: -5.704422e-16}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Pistol Grip Screw.step
+      parentName: Pistol Grip Assembly.step
+      position: {x: 0.039838158, y: -0.05813125, z: -0.011115051}
+      rotation: {x: 0.68228877, y: -0.18569347, z: -0.18569347, w: 0.68228877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Pistol Grip Washer.step
+      parentName: Pistol Grip Assembly.step
+      position: {x: 0.040001195, y: -0.057876423, z: -0.011081664}
+      rotation: {x: -0.3513601, y: 0.6136335, z: 0.3513601, w: 0.6136335}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine.step
+      parentName: AR-15.step
+      position: {x: -0.4157075, y: -0.01009883, z: 0.01217046}
+      rotation: {x: -0.68594885, y: -0.35021544, z: -0.54293966, w: 0.33472356}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Body.step
+      parentName: Magazine.step
+      position: {x: -0.0111790635, y: 0.19718404, z: 0.0035326853}
+      rotation: {x: 0.42401063, y: 0.4284028, z: -0.5625576, w: 0.5658754}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Follower.step
+      parentName: Magazine.step
+      position: {x: 0.00016619937, y: 0.18746026, z: 0.0014517092}
+      rotation: {x: 0.5625576, y: 0.5658754, z: 0.42401063, w: -0.4284028}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Spring.step
+      parentName: Magazine.step
+      position: {x: 0.00003425076, y: 0.1944044, z: -0.006871865}
+      rotation: {x: -0.0023460574, y: 0.7979226, z: 0.6027473, w: -0.003105733}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Magazine Floor Plate.step
+      parentName: Magazine.step
+      position: {x: -0.008630645, y: 0.019535687, z: -0.031739637}
+      rotation: {x: 0.5051684, y: -0.5003456, z: 0.49854675, w: 0.4958935}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

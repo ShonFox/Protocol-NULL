@@ -182,3 +182,215 @@ Received Import Request.
 Number of updated assets reloaded before import = 0
 Start importing Assets/!_Project/Materials/staircasePlatform.mat using Guid(0041f505e0642d041bf68318a885971a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e661ad4a8050e74f29d930bb95800eef') in 0.037240 seconds 
 Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 3623.040829 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_2m.prefab
+  artifactKey: Guid(64c16ef28ebaec74594da44c1469cca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_2m.prefab using Guid(64c16ef28ebaec74594da44c1469cca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ceec45676bd478a6e8fca943c7040002') in 0.462182 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_Round_A.prefab
+  artifactKey: Guid(f4f6dd5da242b6f4f85d4cdfcc869e14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_Round_A.prefab using Guid(f4f6dd5da242b6f4f85d4cdfcc869e14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e241a0b7886713ec4984b14f0db69a8b') in 0.042462 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_Corner.prefab
+  artifactKey: Guid(dfe03af8fae1d524abcae27c25fe5558) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_Corner.prefab using Guid(dfe03af8fae1d524abcae27c25fe5558) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '591a1ccbbdd8ef42e1ee6cb32c7d2d86') in 0.267343 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_2m.prefab
+  artifactKey: Guid(5fd2d6bd957bb9a42894824f49bcb9d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_2m.prefab using Guid(5fd2d6bd957bb9a42894824f49bcb9d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c970becf1063e3c215b83604c75b11f5') in 0.065180 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_Corner_C.prefab
+  artifactKey: Guid(0c9672eb56b1f37498522eb2d2f89636) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_Corner_C.prefab using Guid(0c9672eb56b1f37498522eb2d2f89636) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '54667f0804d6f1e1a6c7e1f32981a82a') in 0.233754 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x1_B.prefab
+  artifactKey: Guid(6146b95bec362a04aaaa3e7637fdf1ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x1_B.prefab using Guid(6146b95bec362a04aaaa3e7637fdf1ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ba7870135a72275dcb347b08dd332fe6') in 0.045747 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x1_A.prefab
+  artifactKey: Guid(6f68d9433b9c072428742df15fd2de37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x1_A.prefab using Guid(6f68d9433b9c072428742df15fd2de37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9b4cf7ddff54fb8fb2bf7f3d21f167c5') in 0.038134 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_B.prefab
+  artifactKey: Guid(b8b4ba9f081bedc4da9ca06bfadf9cd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_B.prefab using Guid(b8b4ba9f081bedc4da9ca06bfadf9cd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e930a8c04e7eec014a794c102930abb') in 0.037167 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_Corner_A.prefab
+  artifactKey: Guid(eb0a0953a17ce5040b197f43ad4ba63a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_Corner_A.prefab using Guid(eb0a0953a17ce5040b197f43ad4ba63a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b9b85ac70c23ab9e1b0ee495a6a9c08') in 0.034935 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_B.prefab
+  artifactKey: Guid(8fbfe28c9f66dd145b898d4b5474de4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_B.prefab using Guid(8fbfe28c9f66dd145b898d4b5474de4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '914d6cf1ffefdcf46cfc0cfa284a0c17') in 0.045025 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_Round_A.prefab
+  artifactKey: Guid(1f604cf0d810ea74abe6c38cad828448) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_B_Round_A.prefab using Guid(1f604cf0d810ea74abe6c38cad828448) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbb8b723e9120ef2c726066f07d6babe') in 0.031041 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_Round_D.prefab
+  artifactKey: Guid(a87c0e3ede190234bb02552f61741d88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Rail_A_Round_D.prefab using Guid(a87c0e3ede190234bb02552f61741d88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c15664e07529d226f3bf368318b511d') in 0.028497 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_C.prefab
+  artifactKey: Guid(a36e2aeb33bd17342966de497ccbc276) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x1_C.prefab using Guid(a36e2aeb33bd17342966de497ccbc276) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '343c6016e382d1b6874a4dbe8cd19eee') in 0.036526 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_C.prefab
+  artifactKey: Guid(c0f18ea270c33fb4f86b7c55857fd793) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_C.prefab using Guid(c0f18ea270c33fb4f86b7c55857fd793) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85b4a65458ca4162a803ced68546954e') in 0.043891 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_A.prefab
+  artifactKey: Guid(3a958fe8db5b9a34bb57e4900e67ba1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_1x2_A.prefab using Guid(3a958fe8db5b9a34bb57e4900e67ba1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '460f4fac2cea8a39d2e48bc66960999e') in 0.036989 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_A.prefab
+  artifactKey: Guid(9f9cf74b34201fb44a03b8a74f6811d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_A.prefab using Guid(9f9cf74b34201fb44a03b8a74f6811d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c15e31031f31b08e95afddb988802888') in 0.036613 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 2.267263 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_Corner_B.prefab
+  artifactKey: Guid(f6d4e4a55e94d88449683829a5e0334d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_Corner_B.prefab using Guid(f6d4e4a55e94d88449683829a5e0334d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20f6cc3cd982c4ed64d60620ab5f5a33') in 0.178966 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_Corner_D.prefab
+  artifactKey: Guid(8dd2703e419e4a249b2f36b878fabe85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x2_Corner_D.prefab using Guid(8dd2703e419e4a249b2f36b878fabe85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8205941943d73a50bcfa4ae7c814594e') in 0.259087 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x3_B.prefab
+  artifactKey: Guid(8680b12426021ab47825949b888db540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_2x3_B.prefab using Guid(8680b12426021ab47825949b888db540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4161439085f3b1f98860a43343cc7e0') in 0.117909 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x2.prefab
+  artifactKey: Guid(ed7eba1a6de8d7248adbccc73b9320e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x2.prefab using Guid(ed7eba1a6de8d7248adbccc73b9320e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fed0db635177585604ba9cf401edc10') in 0.068330 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x1.prefab
+  artifactKey: Guid(a440ba7ec55080a418b0049aa0ebaa64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x1.prefab using Guid(a440ba7ec55080a418b0049aa0ebaa64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '265e6c06f05d8d6fb4ff2af273072faa') in 0.030957 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.070997 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x3_Corner_A.prefab
+  artifactKey: Guid(964064bb7c1de054bac3cab6f31ea50f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_3x3_Corner_A.prefab using Guid(964064bb7c1de054bac3cab6f31ea50f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'abe6b785cece84472c89150895a24c47') in 0.380211 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Rail_1m.prefab
+  artifactKey: Guid(1c5637f7dddb613459e4162013a5f77c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Rail_1m.prefab using Guid(1c5637f7dddb613459e4162013a5f77c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '747dd267b065979e3d7cb25da1d1a7bc') in 0.019298 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Rail_3m.prefab
+  artifactKey: Guid(a3192eaae167fa2448eaa193df6fdb2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Rail_3m.prefab using Guid(a3192eaae167fa2448eaa193df6fdb2d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b380eb4f2e70ef7e2c862fbafd5f059') in 0.118571 seconds 
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.308461 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Round_2x3_A.prefab
+  artifactKey: Guid(62b39a503dde8e44c971d7e26f51a837) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Round_2x3_A.prefab using Guid(62b39a503dde8e44c971d7e26f51a837) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e432d0f1e30fd27ff9492a2aa9f9fbe3') in 0.094783 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Round_3x1_C.prefab
+  artifactKey: Guid(9b77f4f2352eb2a4d88f3dbe0b319e05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/LoafbrrAssets/ModularArena/Prefabs/stair/Stairs_A_Round_3x1_C.prefab using Guid(9b77f4f2352eb2a4d88f3dbe0b319e05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f046830da5ec0287c4683394fee278a7') in 0.082816 seconds 
+Number of asset objects unloaded after import = 21
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

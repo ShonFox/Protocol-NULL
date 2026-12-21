@@ -2175,6 +2175,19 @@ MonoBehaviour:
   radius: 200
   deadZone: 25
   slowMotion: 1
+--- !u!114 &1866035002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 167844689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e5fbfbd9c804e049b9c74d096d69df6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  manager: {fileID: 1866035000}
 --- !u!1 &1878533308
 GameObject:
   m_ObjectHideFlags: 0
@@ -2578,6 +2591,10 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1866034995}
+    - target: {fileID: 959026596912996125, guid: e90f431b6c902bb4fb99d0b555ee0e5d, type: 3}
+      propertyPath: m_WarningMessage
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 5692011203754200320, guid: e90f431b6c902bb4fb99d0b555ee0e5d, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1

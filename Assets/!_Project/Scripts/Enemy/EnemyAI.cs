@@ -19,6 +19,8 @@ public class EnemyAI : MonoBehaviour
     float attackTimer;
     float nextLog;
 
+    public float health = 30f;
+
     void Start()
     {
         controller = GetComponent<CharacterController>();
@@ -103,4 +105,15 @@ public class EnemyAI : MonoBehaviour
         if (Vector3.Distance(player.position, transform.position) <= attackRange + 0.5f)
             Debug.Log("Игрок получил урон!");
     }
+
+    public void TakeDamage(float dmg)
+    {
+        health -= dmg;
+        if (health <= 0f)
+        {
+            LootDropper.TryDrop(transform.position);
+            Destroy(gameObject);
+        }
+    }
+
 }

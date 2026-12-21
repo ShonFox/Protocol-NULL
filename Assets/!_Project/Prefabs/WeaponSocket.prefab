@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2853653616738554658}
+  - component: {fileID: 1123039280713069054}
   m_Layer: 0
   m_Name: WeaponSocket
   m_TagString: Untagged
@@ -32,6 +33,60 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1123039280713069054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2853653616738554669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 643ad71775ef4904dac9815cf19e0785, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: "\u0412\u0438\u043D\u0442\u043E\u0432\u043A\u0430"
+  bulletPrefab: {fileID: 6718455168454326349, guid: 1a1d4010dd2a69448b54ac506b53fbfc, type: 3}
+  muzzle: {fileID: 2181208149473265047}
+  damage: 10
+  fireRate: 8
+  bulletSpeed: 45
+  range: 30
+  pellets: 1
+  spreadAngle: 0
+  magazineSize: 30
+  reloadTime: 1.5
+--- !u!1 &4399973973140449068
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2181208149473265047}
+  m_Layer: 0
+  m_Name: Muzzle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2181208149473265047
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4399973973140449068}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0.013, y: 0.19, z: 0.011}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1027692566091808065}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1001 &2853653616712080885
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -653,6 +708,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 059a77a9f0bebb745a5a291bdaefc204, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9a01ca0eaa3ec9746ae23b9644b8c8b1, type: 3}
+--- !u!4 &1027692566091808065 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3015492183359217844, guid: 9a01ca0eaa3ec9746ae23b9644b8c8b1, type: 3}
+  m_PrefabInstance: {fileID: 2853653616712080885}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2310504548321245726 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9a01ca0eaa3ec9746ae23b9644b8c8b1, type: 3}

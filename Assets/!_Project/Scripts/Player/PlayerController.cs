@@ -32,7 +32,7 @@ public class PlayerController : MonoBehaviour
         // 2. Двигаем персонажа
         if (move.magnitude >= 0.1f)
         {
-            controller.Move(move * speed * Time.deltaTime);
+            controller.Move(move * speed * Time.deltaTime * PlayerBuffs.Instance.SpdMult);
         }
 
         // 3. Гравитация с проверкой земли лучом
